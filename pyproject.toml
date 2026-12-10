@@ -1,0 +1,9 @@
+[project]
+name = "retos-python-funciones-listas"
+version = "1.0.0"
+description = "Siete retos de Python con pytest"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
